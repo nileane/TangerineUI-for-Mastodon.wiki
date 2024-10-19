@@ -10,20 +10,6 @@ Tangerine UI is a vibrant, fully-featured custom theme for Mastodon's Web UI tha
 
 [🕹️ **Live demo** @ nileane.fr](https://nileane.fr) • [👋 **Follow Tangerine UI** on Mastodon](https://nileane.fr/@TangerineUI) • [📝 **Release notes**](https://github.com/nileane/TangerineUI-for-Mastodon/releases)
 
-## Table of contents
-
-* [**Variants**](#variants)
-* [**Features**](#features)
-* [**List of instances that use Tangerine UI**](#list-of-instances-that-use-tangerine-ui)
-* [**Compatibility**](#compatibility)
-* [**Installation**](#installation-for-mastodon-admins)
-  * [Install on a **Mastodon** instance](#installation-for-mastodon-admins)
-  * [Install on a **Glitch-soc** instance](#installation-for-glitch-soc-admins)
-  * [Install as a regular user](#installation-for-regular-users)
-* [**Accessibility**](#accessibility)
-* [**Credits**](#credits)
-* [**Support me**](#support-me-3)
-  
 
 ## Variants
 
