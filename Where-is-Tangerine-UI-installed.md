@@ -1,5 +1,6 @@
-These are known Mastodon instances that have enabled Tangerine UI for their users, either as the only theme or as an optional theme.[^1]
-[^1]: If you're an admin and have installed Tangerine UI on your instance, **feel free to add yours to this list**. (Make a Pull Request, or just [DM me](https://nileane.fr/@tangerineui))
+These are known Mastodon instances that have enabled Tangerine UI for their users, either as the only theme or as an optional theme.
+
+If you're an admin and have installed Tangerine UI on your instance, **feel free to add yours to this list**. (Make a Pull Request, or just [DM me](https://nileane.fr/@tangerineui))
 
 | **Instance**                                               | **User count** | **Installed as...** | **Default theme?**      |
 | ---------------------------------------------------------- | -------------- | ------------------- | ----------------------- |
